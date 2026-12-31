@@ -1,44 +1,18 @@
-# Tech N' Logic<sup>®</sup>
+# Tech N' Logic<sup>®</sup> · perfil da organização
 
-This repository is dedicated to the development and management of the **Tech N' Logic<sup>®</sup>** platform, the flagship software product of **Fulltechware<sup>®</sup>**. It contains resources, documentation, releases, and updates related to the **Tech N' Logic<sup>®</sup>** ecosystem. This repository is private and all software is proprietary and copyrighted.
+Este repositório guarda o perfil público da **Tech N' Logic<sup>®</sup>**, empresa de pesquisa e desenvolvimento (P&D) da **Fulltechware<sup>®</sup>**.
 
-## Repository Structure
+- [`profile/README.md`](profile/README.md): texto exibido na [página da organização](https://github.com/Tech-N-Logic).
+- [`LICENSE`](LICENSE): software proprietário, todos os direitos reservados.
 
-The repository's directory and file structure includes:
+## Onde encontrar cada coisa
 
-- **/.github**: Contains GitHub-specific configurations, such as issue and pull request templates.
-- **.gitignore**: File to ignore specific files and directories during commits.
-- **LICENSE**: Software license file, stating that all rights are reserved and the software is proprietary.
-- **/profile/README.md**: Description displayed on the organization's GitHub profile, explaining the vision and features of **Tech N' Logic<sup>®</sup>**.
+- **Soluções, produtos e contratação:** [site da Fulltechware<sup>®</sup>](https://tech-n-logic.github.io/fulltechware/)
+- **Código do site:** [Tech-N-Logic/fulltechware](https://github.com/Tech-N-Logic/fulltechware)
+- **Perfil da Fulltechware<sup>®</sup>:** [github.com/fulltechware](https://github.com/fulltechware)
 
-## About Tech N' Logic<sup>®</sup>
-
-The **Tech N' Logic<sup>®</sup>** platform is a suite of robust software development solutions designed to be modular and customizable. Our focus is on creating an ecosystem that grows and evolves with the needs of our customers and the developer community.
-
-For more details on the vision, key features, and technologies used, please see the [Organization Profile README](https://github.com/Tech-N-Logic).
-
-## License
-
-This software is licensed under a [Proprietary License](LICENSE), with all rights reserved. This means that the software cannot be used, modified, or redistributed without express permission from the author.
-
-## Technologies and Tools
-
-Our development stack covers a wide range of modern technologies, such as:
-
-- **Programming Languages**: JavaScript, TypeScript, Go, PHP, Java.
-
-- **Frameworks and Libraries**: Angular, Vue.js, Electron, Spring Boot, Symfony and more.
-- **Database**: MongoDB, SQLite, PostgreSQL.
-- **DevOps and Infrastructure**: Docker, Linux, Shell Script.
-
-## Contributions
-
-This project is currently not open for public contributions due to its proprietary nature. However, we are interested in strategic collaborations. If you would like to collaborate, please contact us directly.
-
-## Contact
-
-To learn more about **Tech N' Logic<sup>®</sup>** or to contact our team, please visit the [official Fulltechware<sup>®</sup> website](https://fulltechware.com).
+O projeto não está aberto a contribuições públicas. Para parcerias, escreva para [fulltechware@gmail.com](mailto:fulltechware@gmail.com).
 
 ---
 
-© 2024 Fulltechware<sup>®</sup>. All rights reserved.
+© 2026 Fulltechware<sup>®</sup>. Todos os direitos reservados.
